@@ -9,11 +9,11 @@
 %  Transitivity of preferences is included in the instance description.
 
 % Define: Acceptability -- agent Y is acceptable to X if X prefers Y.
-acceptable(X,Y) :- prefer(X,Y,_).
-acceptable(X,Y) :- prefer(X,_,Y).
+acceptable(X,Y) :- prefer2(X,Y,_).
+acceptable(X,Y) :- prefer2(X,_,Y).
 
 % Generate a matching: For every agent X, find exactly 1 roommate
-1{roommate(X,Y): agent(X), acceptableTo(X,Y)}1 :- agent(Y).
+1{roommate(X,Y): agent(Y), acceptableTo(X,Y)}1 :- agent(X).
 :- roommate(X,Y), not roommate(Y,X), agent(X;Y).
 
 % Remark: The matching is symmetric and injective 
