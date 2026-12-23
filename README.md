@@ -73,5 +73,6 @@ To run our implementation:
 * **Almost stable solution:**  ```clingo almost.lp input.lp```
 
 *******************************************************
-\## \*Benchmark Instances\* Under \`/SRI-Instances\` and \`/SRTI-Instances\`, we provide benchmark instances for SRI and SRTI, respectively.
+## *Benchmark Instances* 
+Under `/SRI-Instances` and `/SRTI-Instances`, we provide benchmark instances for SRI and SRTI, respectively.
 
